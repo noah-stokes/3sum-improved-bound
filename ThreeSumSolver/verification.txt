@@ -1,0 +1,103 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+1093 solver modules checked from Lean sources using lean -j1 -DautoImplicit=false -o <module>.olean <module>.lean in dependency order.
+All solver module outputs up to date. No errors or placeholders found.
+4291e3f05781cea42f9d672ff73ceac1f6d1a0c3021038e94372fa8f7e1ad987  port/Submission/EndStatement.lean
+$ lake env lean -j1 -DautoImplicit=false Submission.lean
+'Race.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lake env lean -j1 -DautoImplicit=false -o .lake/build/lib/lean/Audit.olean Audit.lean
+'ThreeSum.weighted_solved_above_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeSumAudit.tighter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeSumAudit.tighter_lt_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeSumAudit.tighter_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Race.bound : EndStatement.ThreeSum.SolvedInTime (19202794081847423 / 10000000000000000) :=
+ThreeSum.weighted_solved_in_target_time
+'Race.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeSumAudit.strict_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeSumAudit.exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lake env leanchecker -v Audit
+replaying Audit
+Audit replay passed.
+leanchecker replay relative to imports passed for all 82 added or modified solver dependencies.
+These replays are additional checks using the same Lean kernel.
+  Submission.Optimality.Interval
+  Submission.Optimality.LogBounds
+  Submission.ThreeSum.LightExtensionQuotientPredicate
+  Submission.Weighted.Addresses
+  Submission.Weighted.BankCanonical
+  Submission.Weighted.BankCoordinate
+  Submission.Weighted.BankEnumeration
+  Submission.Weighted.BankStageModel
+  Submission.Weighted.BankStages
+  Submission.Weighted.BankSweep
+  Submission.Weighted.Cache
+  Submission.Weighted.Enumeration
+  Submission.Weighted.EnumerationSetup
+  Submission.Weighted.EulerMetadata
+  Submission.Weighted.FrontendResources
+  Submission.Weighted.Frozen
+  Submission.Weighted.FrozenBranches
+  Submission.Weighted.FrozenMain
+  Submission.Weighted.FrozenPhysical
+  Submission.Weighted.FrozenPrepare
+  Submission.Weighted.FrozenQueryCost
+  Submission.Weighted.FrozenTime
+  Submission.Weighted.Global.CountFrontendBudget
+  Submission.Weighted.Global.DimensionBounds
+  Submission.Weighted.Global.FrontendResources
+  Submission.Weighted.Global.LightTernaryPrefixHeader
+  Submission.Weighted.Global.LightTernaryPrefixLoop
+  Submission.Weighted.Global.LightTernaryPrefixPrepare
+  Submission.Weighted.Global.LightTernaryPrefixSetup
+  Submission.Weighted.Global.LightTernaryPrefixStep
+  Submission.Weighted.Global.TernaryActualColoredRuntime
+  Submission.Weighted.Global.TernaryActualPrefixRuntime
+  Submission.Weighted.Global.TernaryActualRuntimeParameters
+  Submission.Weighted.Global.TernaryActualSeedRuntime
+  Submission.Weighted.Global.TernaryArenaArgumentBudget
+  Submission.Weighted.Global.TernaryArenaCountReady
+  Submission.Weighted.Global.TernaryArenaFinalBounds
+  Submission.Weighted.Global.TernaryArenaFrontendResources
+  Submission.Weighted.Global.TernaryArenaHeaderAgreement
+  Submission.Weighted.Global.TernaryArenaPrefixFootprints
+  Submission.Weighted.Global.TernaryArenaPrefixPrepare
+  Submission.Weighted.Global.TernaryArenaPrefixPrepareAllocation
+  Submission.Weighted.Global.TernaryCoverCapParameters
+  Submission.Weighted.Global.TernaryCoverFrequency
+  Submission.Weighted.Global.TernaryCoverScale
+  Submission.Weighted.Global.TernaryEntropyRates
+  Submission.Weighted.Global.TernaryFinalSolver
+  Submission.Weighted.Global.TernaryGoodOutputCatalog
+  Submission.Weighted.Global.TernaryOversizeDimensions
+  Submission.Weighted.Global.TernaryOversizeOverhead
+  Submission.Weighted.Global.TernaryOversizePrime
+  Submission.Weighted.Global.TernaryOversizeRates
+  Submission.Weighted.Global.TernaryPairedFamilyMargin
+  Submission.Weighted.Global.TernaryPartitionCount
+  Submission.Weighted.Global.TernaryPrefixSetupResources
+  Submission.Weighted.Global.TernaryPrincipalDimensions
+  Submission.Weighted.Global.TernaryProfileRuntime
+  Submission.Weighted.Global.TernaryUniformQueryTime
+  Submission.Weighted.GlobalBank
+  Submission.Weighted.GlobalLocalParameters
+  Submission.Weighted.GlobalParameters
+  Submission.Weighted.KernelProgram
+  Submission.Weighted.LightCost
+  Submission.Weighted.LightEnumeration
+  Submission.Weighted.LightNearEnumeration
+  Submission.Weighted.LightNearEnumerationMain
+  Submission.Weighted.NearBankEnumeration
+  Submission.Weighted.NearDigits
+  Submission.Weighted.NearEnumeration
+  Submission.Weighted.NearPair
+  Submission.Weighted.NearSetup
+  Submission.Weighted.NearSource
+  Submission.Weighted.NearSourceWords
+  Submission.Weighted.Parameters
+  Submission.Weighted.PhysicalEuler
+  Submission.Weighted.Predecessor
+  Submission.Weighted.PredecessorTable
+  Submission.Weighted.PreparedWanted
+  Submission.Weighted.QueryBudget
+  Submission.Weighted.QueryPlan
+  Submission.Weighted.Schedule
+  Submission.Weighted.WantedQuery
