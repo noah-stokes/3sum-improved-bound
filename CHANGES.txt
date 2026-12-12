@@ -1,6 +1,3 @@
-Relative to bca770d235e891cfa4f7e40911107f7daeb7d502
-
-Added Audit.lean
 Added Submission/Optimality/Interval.lean
 Added Submission/Optimality/LogBounds.lean
 Modified Submission/ThreeSum/LightExtensionQuotientPredicate.lean
